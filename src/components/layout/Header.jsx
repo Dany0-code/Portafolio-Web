@@ -38,7 +38,7 @@ const Header = () => {
         {/* Logo */}
         <div className="header-logo">
           <Link to="hero" smooth={true} duration={500} onClick={closeMobileMenu}>
-            <span className="logo-text">&lt;TuNombre /&gt;</span>
+            <span className="logo-text">&lt;Dany /&gt;</span>
           </Link>
         </div>
 

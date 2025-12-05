@@ -27,52 +27,40 @@ import {
 export const skillsData = {
   frontend: [
     {
-      name: "React",
-      icon: FaReact,
-      level: "Avanzado",
-      color: "#61DAFB"
-    },
-    {
-      name: "JavaScript",
-      icon: FaJs,
-      level: "Avanzado",
-      color: "#F7DF1E"
-    },
-    {
-      name: "TypeScript",
-      icon: SiTypescript,
-      level: "Intermedio",
-      color: "#3178C6"
-    },
-    {
       name: "HTML5",
       icon: FaHtml5,
-      level: "Avanzado",
+      level: "Aprendiendo",
       color: "#E34F26"
     },
     {
       name: "CSS3",
       icon: FaCss3Alt,
-      level: "Avanzado",
+      level: "Aprendiendo",
       color: "#1572B6"
     },
     {
-      name: "Tailwind CSS",
-      icon: SiTailwindcss,
-      level: "Intermedio",
+      name: "JavaScript",
+      icon: FaJs,
+      level: "Básico",
+      color: "#F7DF1E"
+    },
+    {
+      name: "React",
+      icon: FaReact,
+      level: "Básico",
+      color: "#61DAFB"
+    },
+    {
+      name: "Responsive Design",
+      icon: FaCss3Alt,
+      level: "Básico",
       color: "#06B6D4"
     },
     {
-      name: "Redux",
-      icon: SiRedux,
-      level: "Intermedio",
-      color: "#764ABC"
-    },
-    {
-      name: "Next.js",
-      icon: SiNextdotjs,
+      name: "Vite",
+      icon: SiVite,
       level: "Básico",
-      color: "#000000"
+      color: "#646CFF"
     }
   ],
   
@@ -80,38 +68,26 @@ export const skillsData = {
     {
       name: "Node.js",
       icon: FaNodeJs,
-      level: "Avanzado",
+      level: "Básico",
       color: "#339933"
     },
     {
       name: "Express",
       icon: SiExpress,
-      level: "Avanzado",
+      level: "Aprendiendo",
       color: "#000000"
+    },
+    {
+      name: "APIs",
+      icon: FaNodeJs,
+      level: "Básico",
+      color: "#47A248"
     },
     {
       name: "MongoDB",
       icon: SiMongodb,
-      level: "Intermedio",
+      level: "Aprendiendo",
       color: "#47A248"
-    },
-    {
-      name: "PostgreSQL",
-      icon: SiPostgresql,
-      level: "Intermedio",
-      color: "#4169E1"
-    },
-    {
-      name: "Python",
-      icon: FaPython,
-      level: "Básico",
-      color: "#3776AB"
-    },
-    {
-      name: "Firebase",
-      icon: SiFirebase,
-      level: "Intermedio",
-      color: "#FFCA28"
     }
   ],
   
@@ -119,46 +95,39 @@ export const skillsData = {
     {
       name: "Git",
       icon: FaGitAlt,
-      level: "Avanzado",
+      level: "Básico",
       color: "#F05032"
     },
     {
       name: "GitHub",
       icon: FaGithub,
-      level: "Avanzado",
+      level: "Básico",
       color: "#181717"
     },
     {
-      name: "Vite",
-      icon: SiVite,
-      level: "Intermedio",
-      color: "#646CFF"
-    },
-    {
-      name: "Docker",
-      icon: FaDocker,
-      level: "Básico",
-      color: "#2496ED"
-    },
-    {
-      name: "Figma",
+      name: "VS Code",
       icon: FaFigma,
       level: "Intermedio",
-      color: "#F24E1E"
+      color: "#007ACC"
     },
     {
-      name: "Vercel",
-      icon: SiVercel,
-      level: "Intermedio",
-      color: "#000000"
+      name: "Chrome DevTools",
+      icon: FaFigma,
+      level: "Básico",
+      color: "#4285F4"
+    },
+    {
+      name: "NPM",
+      icon: FaNodeJs,
+      level: "Básico",
+      color: "#CB3837"
     }
   ]
 }
 
 // Skills como lista simple (alternativa)
 export const skillsList = [
-  "React", "JavaScript", "TypeScript", "HTML5", "CSS3",
-  "Node.js", "Express", "MongoDB", "PostgreSQL",
-  "Git", "GitHub", "Vite", "Tailwind CSS", "Redux",
-  "REST API", "Responsive Design", "Scrum", "Agile"
+  "HTML5", "CSS3", "JavaScript", "React", "Git", "GitHub",
+  "Node.js", "Responsive Design", "VS Code", "Vite",
+  "Aprendizaje Continuo", "Resolución de Problemas"
 ]

@@ -1,5 +1,6 @@
 import { personalInfo } from '../../data/personalInfo'
 import '../../styles/components/About.css'
+import fotoProfile from '../../assets/images/foto.jpg'
 
 const About = () => {
   return (
@@ -12,7 +13,7 @@ const About = () => {
           <div className="about-image">
             <div className="about-image-wrapper">
               <img
-                src="/src/assets/images/avatar.jpg"
+                src={fotoProfile}
                 alt={personalInfo.name}
                 className="about-img"
               />

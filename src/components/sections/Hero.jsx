@@ -1,7 +1,8 @@
-import { FaGithub, FaLinkedin, FaArrowDown } from 'react-icons/fa'
+import { FaGithub, FaCode, FaArrowDown } from 'react-icons/fa'
 import { Link } from 'react-scroll'
 import { personalInfo } from '../../data/personalInfo'
 import '../../styles/components/Hero.css'
+import fotoProfile from '../../assets/images/foto.jpg'
 
 const Hero = () => {
   return (
@@ -58,13 +59,13 @@ const Hero = () => {
               <FaGithub />
             </a>
             <a
-              href={personalInfo.social.linkedin}
+              href={personalInfo.social.portfolio}
               target="_blank"
               rel="noopener noreferrer"
               className="hero-social-link"
-              aria-label="LinkedIn"
+              aria-label="Portfolio Repository"
             >
-              <FaLinkedin />
+              <FaCode />
             </a>
           </div>
         </div>
@@ -73,7 +74,7 @@ const Hero = () => {
         <div className="hero-image">
           <div className="image-wrapper">
             <img
-              src="/src/assets/images/avatar.jpg"
+              src={fotoProfile}
               alt={personalInfo.name}
               className="avatar-img"
             />

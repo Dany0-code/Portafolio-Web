@@ -1,4 +1,4 @@
-import { FaGithub, FaLinkedin, FaTwitter, FaEnvelope } from 'react-icons/fa'
+import { FaGithub, FaEnvelope, FaCode } from 'react-icons/fa'
 import { personalInfo } from '../../data/personalInfo'
 import '../../styles/components/Footer.css'
 
@@ -20,22 +20,13 @@ const Footer = () => {
             <FaGithub />
           </a>
           <a
-            href={personalInfo.social.linkedin}
+            href={personalInfo.social.portfolio}
             target="_blank"
             rel="noopener noreferrer"
             className="social-link"
-            aria-label="LinkedIn"
+            aria-label="Portfolio Repository"
           >
-            <FaLinkedin />
-          </a>
-          <a
-            href={personalInfo.social.twitter}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="social-link"
-            aria-label="Twitter"
-          >
-            <FaTwitter />
+            <FaCode />
           </a>
           <a
             href={`mailto:${personalInfo.email}`}

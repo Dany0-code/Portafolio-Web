@@ -1,40 +1,38 @@
-# 🚀 Mi Portafolio Web
+# 🎓 Mi Portafolio Web - Estudiante de Ingeniería de Sistemas
 
-Portafolio web personal desarrollado con React, mostrando mis proyectos, habilidades y experiencia como desarrollador web.
-
-![Portfolio Preview](./public/images/preview.png)
+Portafolio web personal desarrollado con React como parte de mi proceso de aprendizaje en desarrollo web. Aquí muestro mis proyectos de práctica y las habilidades que voy adquiriendo.
 
 ## 📋 Descripción
 
-Este es mi portafolio personal construido como parte de una práctica de desarrollo con metodología Scrum. El sitio presenta un diseño moderno y responsive que muestra mi trabajo, habilidades técnicas y proporciona múltiples formas de contacto.
+Este es mi primer portafolio personal construido como parte de una práctica de desarrollo con metodología Scrum. Como estudiante de Ingeniería de Sistemas, este proyecto representa un hito importante en mi formación académica y mi viaje de aprendizaje. El sitio presenta un diseño responsive donde comparto mis proyectos de práctica y mi progreso.
 
 ## ✨ Características Principales
 
-- ⚛️ **Desarrollado con React** - Arquitectura de componentes moderna
-- 📱 **Diseño Responsive** - Optimizado para móvil, tablet y desktop
-- 🎨 **UI/UX Moderna** - Interfaz limpia y profesional
-- 📧 **Formulario de Contacto** - Integración con EmailJS para recibir mensajes
-- 🔗 **Enlaces a Proyectos** - Links directos a demos y repositorios en GitHub
-- ⚡ **Performance Optimizada** - Carga rápida con Vite
-- 🎯 **Navegación Suave** - Smooth scroll entre secciones
+- ⚛️ **Mi Primer Proyecto con React** - Aprendiendo arquitectura de componentes
+- 📱 **Diseño Responsive** - Practiqué diseño para diferentes dispositivos
+- 🎨 **UI/UX Básica** - Interfaz limpia y sencilla
+- 📧 **Formulario de Contacto** - Implementación de formulario funcional
+- 🔗 **Enlaces a Mis Prácticas** - Links a mis repositorios en GitHub
+- ⚡ **Desarrollado con Vite** - Mi primera experiencia con esta herramienta
+- 🎯 **Navegación Suave** - Implementé smooth scroll entre secciones
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Tecnologías que Estoy Aprendiendo
 
-### Frontend
-- **React** ^18.2.0 - Librería de JavaScript para interfaces de usuario
-- **Vite** ^4.4.0 - Build tool rápido y moderno
-- **React Icons** - Librería de iconos
-- **React Scroll** - Navegación suave entre secciones
+### Frontend (En Aprendizaje)
+- **React** ^18.2.0 - Mi primera librería de JavaScript
+- **Vite** ^4.4.0 - Build tool moderno
+- **HTML5 & CSS3** - Fundamentos del desarrollo web
+- **JavaScript ES6** - Aprendiendo JavaScript moderno
 
 ### Herramientas
-- **EmailJS** - Servicio para envío de emails desde el formulario
-- **Git & GitHub** - Control de versiones
-- **ESLint** - Linter de código
+- **Git & GitHub** - Control de versiones (nivel básico)
+- **VS Code** - Mi editor favorito
+- **Chrome DevTools** - Para depurar mi código
 
 ### Styling
 - **CSS3** - Estilos personalizados
-- **CSS Variables** - Sistema de diseño con variables
-- **Flexbox & Grid** - Layouts modernos
+- **Flexbox & Grid** - Aprendiendo layouts modernos
+- **Responsive Design** - Diseño adaptable
 
 ## 📁 Estructura del Proyecto
 
